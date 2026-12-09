@@ -1,20 +1,20 @@
 {
-  "name": "async_execution_da",
-  "package": "async-execution-da",
-  "version": "1.0.0",
-  "title": "مكتبة async_execution_da — مكتبة async_execution_da للغة APL للغة APL",
-  "description": "مكتبة async_execution_da للغة APL. كلمات عربية للغة APL تلف حزمة async_execution_da.",
-  "entry": "async_execution_da_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "async-execution-da"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "async_execution_da"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-async_execution_da"
+ "name": "async_execution_da",
+ "package": "async-execution-da",
+ "version": "1.0.0",
+ "title": "مكتبة async_execution_da للغة APL",
+ "description": "مكتبة async_execution_da للغة APL. كلمات عربية للغة APL تلف حزمة async_execution_da.",
+ "entry": "async_execution_da_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "async-execution-da"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "async_execution_da"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-async_execution_da"
 }
