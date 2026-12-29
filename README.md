@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة async_execution_da للغة APL
 
 مكتبة async_execution_da للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `async_execution_da`.
